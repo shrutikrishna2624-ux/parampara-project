@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Parampara - India's Heritage</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header>
+    <div class="navbar">
+      <div class="logo border">Parampara</div>
+      <div class="tagline">
+        <div class="line1"><p>Where Culture</p></div>
+        <div class="line2"><p>Meets Tradition</p></div>
+      </div>
+
+      <div class="nav-search">
+        <select id="category" class="category-select">
+          <option value="All">All</option>
+          <option value="Fashion">Fashion</option>
+          <option value="Home & Kitchen">Home & Kitchen</option>
+          <option value="Arts & Crafts">Arts & Crafts</option>
+        </select>
+        <input type="text" placeholder=" Search for Product" class="search-bar border">
+        <div class="search-icon"><i class="fa-solid fa-magnifying-glass"></i></div>
+      </div>
+
+      <div class="nav-links">
+        <div class="Home border"><p>Home</p></div>
+        <div class="Festival border"><p>Shop by Festival</p></div>
+        <div class="Seller border"><p>Shop by State</p></div>
+        <div class="About border"><p>About Us</p></div>
+        <div class="Contact border"><p>Contact Us</p></div>
+        <div class="cart border"><i class="fa-solid fa-cart-shopping"></i></div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Banner -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Discover India's Rich Heritage</h1>
+      <p>Connect with authentic artisans and handcrafted treasures that tell stories of our timeless traditions.</p>
+      <div class="hero-buttons">
+        <div class="hero-button1">
+          <button>Shop by Festival <i class="fa-solid fa-arrow-right"></i></button>
+        </div>
+        <div class="hero-button2">
+          <button>Become a Seller <i class="fa-solid fa-receipt"></i></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Festival Highlights -->
+  <section class="section">
+    <h2>Festival Highlights</h2>
+    <div class="card-grid" id="festivalCards">
+      <div class="card">
+        <img src="diwalii.png" alt="Diwali">
+        <h3>Diwali</h3>
+        <p>Celebrate the festival of lights with handcrafted diyas and decor.</p>
+        <button>Shop Now</button>
+      </div>
+     
+      <div class="card">
+        <img src="navratri.png" alt="Navratri">
+        <h3>Navratri</h3>
+        <p>Dandiya dresses, jewelry, and devotional items for celebration.</p>
+        <button>Shop Now</button>
+      </div>
+      <div class="card">
+        <img src="eid.png" alt="Eid">
+        <h3>Eid</h3>
+        <p>Explore traditional attire, sweets, and festive gifts.</p>
+        <button>Shop Now</button>
+      </div>
+      <div class="card">
+        <img src="ganpati.png" alt="Ganpati">
+        <h3>Ganpati</h3>
+        <p>Handcrafted idols, modaks, and festive decor.</p>
+        <button>Shop Now</button>
+      </div>
+    </div>
+  </section>
+
+ <section class="shop-state">
+    <h2>Shop by State</h2>
+    <p>Explore unique crafts and traditions from different states of India.</p>
+
+    <div class="state-grid">
+      <div class="state-card" data-state="Maharashtra">Maharashtra 
+         <i class="fa-solid fa-location-dot"></i>
+      </div>
+      <div class="state-card" data-state="Kerala">Kerala
+         <i class="fa-solid fa-location-dot"></i>
+      </div>
+      <div class="state-card" data-state="Rajasthan">Rajasthan
+         <i class="fa-solid fa-location-dot"></i>
+      </div>
+      <div class="state-card" data-state="Gujarat">Gujarat
+         <i class="fa-solid fa-location-dot"></i>
+      </div>
+      <div class="state-card" data-state="West Bengal">West Bengal
+         <i class="fa-solid fa-location-dot"></i>
+      </div>
+      <div class="state-card" data-state="Karnataka">Karnataka
+         <i class="fa-solid fa-location-dot"></i>
+      </div>
+      <div class="state-card" data-state="Tamil Nadu">Tamil Nadu
+         <i class="fa-solid fa-location-dot"></i>
+      </div>
+      <div class="state-card" data-state="Uttar Pradesh">Uttar Pradesh
+         <i class="fa-solid fa-location-dot"></i>
+      </div>
+      <div class="state-card" data-state="Punjab">Punjab
+         <i class="fa-solid fa-location-dot"></i>
+      </div>
+      <div class="state-card" data-state="Odisha">Odisha
+         <i class="fa-solid fa-location-dot"></i>
+      </div>
+      <div class="state-card" data-state="Assam">Assam
+         <i class="fa-solid fa-location-dot"></i>
+      </div>
+      <div class="state-card" data-state="Himachal Pradesh">Himachal Pradesh
+         <i class="fa-solid fa-location-dot"></i>
+      </div>
+    </div>
+  </section>
+  <!-- Featured Products -->
+  <section class="section">
+    <h2>Featured Products</h2>
+    <div class="card-grid" id="productCards">
+      <div class="card">
+        <img src="saree.png" alt="Banarasi Silk Saree">
+        <h3>Banarasi Silk Saree</h3>
+        <p class="price">₹15,000</p>
+        <div class="meta">
+          <span><i class="fa-solid fa-location-dot"></i> Uttar Pradesh</span>
+          <span><i class="fa-solid fa-star"></i> 4.8</span>
+        </div>
+        <p class="artisan">by Kamala Devi</p>
+        <div class="buttons">
+          <button class="details">View Details</button>
+          <button class="cart"><i class="fa-solid fa-cart-plus"></i></button>
+        </div>
+      </div>
+      <div class="card">
+        <img src="modak.png" alt="Traditional Modak Set">
+        <h3>Traditional Modak Set</h3>
+        <p class="price">₹500</p>
+        <div class="meta">
+          <span><i class="fa-solid fa-location-dot"></i> Maharashtra</span>
+          <span><i class="fa-solid fa-star"></i> 4.7</span>
+        </div>
+        <p class="artisan">by Priya Sharma</p>
+        <div class="buttons">
+          <button class="details">View Details</button>
+          <button class="cart"><i class="fa-solid fa-cart-plus"></i></button>
+        </div>
+      </div>
+      <div class="card">
+        <img src="saree2.png" alt="Kasavu Saree with Gold Border">
+        <h3>Kasavu Saree with Gold Border</h3>
+        <p class="price">₹8,000</p>
+        <div class="meta">
+          <span><i class="fa-solid fa-location-dot"></i> Kerala</span>
+          <span><i class="fa-solid fa-star"></i> 4.9</span>
+        </div>
+        <p class="artisan">by Meera Nair</p>
+        <div class="buttons">
+          <button class="details">View Details</button>
+          <button class="cart"><i class="fa-solid fa-cart-plus"></i></button>
+        </div>
+      </div>
+      <div class="card">
+        <img src="diya.png" alt="Brass Diya Set">
+        <h3>Brass Diya Set (Pack of 12)</h3>
+        <p class="price">₹1,200</p>
+        <div class="meta">
+          <span><i class="fa-solid fa-location-dot"></i> Rajasthan</span>
+          <span><i class="fa-solid fa-star"></i> 4.6</span>
+        </div>
+        <p class="artisan">by Raj Kumar</p>
+        <div class="buttons">
+          <button class="details">View Details</button>
+          <button class="cart"><i class="fa-solid fa-cart-plus"></i></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- Featured Artisans -->
+<section class="section artisans">
+  <h2>Featured Artisans</h2>
+  <p>Meet the talented craftspeople preserving India's rich cultural heritage.</p>
+
+  <div class="artisan-grid">
+
+    <!-- Artisan 1 -->
+    <div class="artisan-card">
+      <img src="kamala.jpg" alt="Kamala Devi">
+      <div class="artisan-info">
+        <h3>Kamala Devi</h3>
+        <p class="location"><i class="fa-solid fa-location-dot"></i> Uttar Pradesh</p>
+        <p class="rating"><i class="fa-solid fa-star"></i> 4.9</p>
+        <span class="tag">Banarasi Weaving</span>
+        <p class="desc">With 30 years of experience, Kamala creates exquisite Banarasi sarees using traditional techniques passed down through generations.</p>
+        <button class="see-btn">See Collection</button>
+      </div>
+    </div>
+
+    <!-- Artisan 2 -->
+    <div class="artisan-card">
+      <img src="ravi.jpg" alt="Ravi Kumar">
+      <div class="artisan-info">
+        <h3>Ravi Kumar</h3>
+        <p class="location"><i class="fa-solid fa-location-dot"></i> Rajasthan</p>
+        <p class="rating"><i class="fa-solid fa-star"></i> 4.8</p>
+        <span class="tag">Blue Pottery</span>
+        <p class="desc">Ravi specializes in Jaipur's famous blue pottery, creating beautiful decorative items with intricate patterns and vibrant colors.</p>
+        <button class="see-btn">See Collection</button>
+      </div>
+    </div>
+
+    <!-- Artisan 3 -->
+    <div class="artisan-card">
+      <img src="meera.jpg" alt="Meera Nair">
+      <div class="artisan-info">
+        <h3>Meera Nair</h3>
+        <p class="location"><i class="fa-solid fa-location-dot"></i> Kerala</p>
+        <p class="rating"><i class="fa-solid fa-star"></i> 4.9</p>
+        <span class="tag">Kasavu Weaving</span>
+        <p class="desc">Meera crafts traditional Kerala sarees with golden borders, preserving the art of handloom weaving in God's own country.</p>
+        <button class="see-btn">See Collection</button>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+ 
+ <!-- Footer -->
+<footer class="footer">
+  <div class="footer-container">
+    
+    <!-- Logo & About -->
+    <div class="footer-col">
+      <h3 >Parampara</h3>
+      <p>Connecting authentic Indian artisans with the world, preserving our rich cultural heritage through traditional crafts and festival celebrations.</p>
+      <div class="social-icons">
+        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+      </div>
+    </div>
+
+    <!-- Quick Links -->
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#">Shop by Festival</a></li>
+        <li><a href="#">Shop by State</a></li>
+        <li><a href="#">Meet Our Artisans</a></li>
+        <li><a href="#">Become a Seller</a></li>
+      </ul>
+    </div>
+
+    <!-- Customer Support -->
+    <div class="footer-col">
+      <h4>Customer Support</h4>
+      <ul>
+        <li><a href="#">Help Center</a></li>
+        <li><a href="#">Shipping Info</a></li>
+        <li><a href="#">Returns & Exchanges</a></li>
+        <li><a href="#">Contact Us</a></li>
+      </ul>
+    </div>
+
+    <!-- Contact Info -->
+    <div class="footer-col">
+      <h4>Contact Info</h4>
+      <ul>
+        <li><i class="fa-solid fa-envelope"></i> support@parampara.com</li>
+        <li><i class="fa-solid fa-phone"></i> +91 98765 43210</li>
+        <li><i class="fa-solid fa-location-dot"></i> Mumbai, Maharashtra, India</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Bottom Bar -->
+  <div class="footer-bottom">
+    <p>&copy; 2025 Parampara. All rights reserved.</p>
+    <div class="footer-links">
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms of Service</a>
+    </div>
+  </div>
+</footer>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
